@@ -1,0 +1,58 @@
+[
+  {
+    "nama": "Pemrograman Mobile 2",
+    "sks": 3,
+    "nilaiAngka": 92,
+    "nilaiHuruf": "A",
+    "dosen": "Pak Iin, S.T, M.Kom"
+  },
+  {
+    "nama": "Rekayasa Sistem Informasi",
+    "sks": 3,
+    "nilaiAngka": 88,
+    "nilaiHuruf": "A",
+    "dosen": "Pak M. Fahmi Nugraha, M.Kom"
+  },
+  {
+    "nama": "Manajemen Risiko TI",
+    "sks": 3,
+    "nilaiAngka": 80,
+    "nilaiHuruf": "A-",
+    "dosen": "Pak Miki Wijaya, S.T, M.Kom"
+  },
+  {
+    "nama": "Testing & Implementasi SI",
+    "sks": 3,
+    "nilaiAngka": 84,
+    "nilaiHuruf": "A-",
+    "dosen": "Bu Sofia Dewi S.T, M.Kom"
+  },
+  {
+    "nama": "Bahasa Inggris III",
+    "sks": 2,
+    "nilaiAngka": 78,
+    "nilaiHuruf": "B+",
+    "dosen": "Bu Eva Meldi Kulsum, S.Hum, M.Pd"
+  },
+  {
+    "nama": "Kontrol & Audit SI",
+    "sks": 2,
+    "nilaiAngka": 81,
+    "nilaiHuruf": "A-",
+    "dosen": "Pak Nano Suryatna, S.E, M.Kom"
+  },
+  {
+    "nama": "Statistik Komputasi",
+    "sks": 2,
+    "nilaiAngka": 75,
+    "nilaiHuruf": "B+",
+    "dosen": "Pak Nova Indrayana Y., S.T, M.Kom"
+  },
+  {
+    "nama": "Leadership & Communication Skill",
+    "sks": 2,
+    "nilaiAngka": 89,
+    "nilaiHuruf": "A",
+    "dosen": "Bu Yelly A.M. Salam, Dra., M.Pd"
+  }
+]
